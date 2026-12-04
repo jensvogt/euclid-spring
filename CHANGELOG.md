@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.62](https://github.com/jensvogt/euclid-spring/compare/euclid-spring-boot-starter-v0.1.61...euclid-spring-boot-starter-v0.1.62) (2026-12-04)
+
+
+### Bug Fixes
+
+* bump SDK version ([dfedac2](https://github.com/jensvogt/euclid-spring/commit/dfedac25099de6ddffbb1adf175c0b49ba1db1f0))
+
 ## [0.1.61](https://github.com/jensvogt/euclid-spring/compare/euclid-spring-boot-starter-v0.1.60...euclid-spring-boot-starter-v0.1.61) (2026-11-22)
 
 
