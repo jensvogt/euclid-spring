@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.63](https://github.com/jensvogt/euclid-spring/compare/euclid-spring-boot-starter-v0.1.62...euclid-spring-boot-starter-v0.1.63) (2026-12-15)
+
+
+### Bug Fixes
+
+* bump euclid JDK version ([5e5e881](https://github.com/jensvogt/euclid-spring/commit/5e5e88165c0945e307ec2d5ef173c94fe42f5d2c))
+* bump euclid JDK version ([c03a16f](https://github.com/jensvogt/euclid-spring/commit/c03a16fba62f810263ae0060cfc2a37b911f4a77))
+* Unwrap the InvocationTargetException and log the handler's exception message as a single error line. The full stack trace is still logged at debug level for when it is needed. ([92c2276](https://github.com/jensvogt/euclid-spring/commit/92c2276cebb859253c065307013d32f7732e416f))
+* Unwrap the InvocationTargetException and log the handler's exception message as a single error line. The full stack trace is still logged at debug level for when it is needed. ([2060906](https://github.com/jensvogt/euclid-spring/commit/206090669dc88770885a4c5e7533945403ad9c5b))
+* Unwrap the InvocationTargetException and log the handler's exception message as a single error line. The full stack trace is still logged at debug level for when it is needed. ([bed7baa](https://github.com/jensvogt/euclid-spring/commit/bed7baaab11567a2878646e4ba40fb93670db5f8))
+
 ## [0.1.62](https://github.com/jensvogt/euclid-spring/compare/euclid-spring-boot-starter-v0.1.61...euclid-spring-boot-starter-v0.1.62) (2026-12-04)
 
 
