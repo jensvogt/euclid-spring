@@ -21,6 +21,7 @@ import tools.jackson.databind.DeserializationFeature;
 import tools.jackson.databind.ObjectMapper;
 import tools.jackson.databind.json.JsonMapper;
 import java.io.IOException;
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.time.Duration;
 import java.time.Instant;
@@ -1352,8 +1353,18 @@ public class EuclidListenerContainer implements SmartLifecycle {
                         + message.ern() + " while stopping, it will be redelivered");
                 return;
             }
+            // A handler that throws reaches here wrapped by reflection; what matters is what it
+            // threw. Logged as one line: the handler has usually reported its own failure already,
+            // and a reflection stack trace per redelivery buries everything else in the log. The
+            // trace is still there at debug for when it is needed.
+            Throwable cause = e instanceof InvocationTargetException ite && ite.getCause() != null
+                    ? ite.getCause() : e;
             logger.error("Listener for " + registration.describe() + " failed to handle message "
-                    + message.ern(), e);
+                    + message.ern() + ": " + cause.getMessage());
+            if (logger.isDebugEnabled()) {
+                logger.debug("Listener for " + registration.describe() + " failed to handle message "
+                        + message.ern(), cause);
+            }
         }
     }
 
