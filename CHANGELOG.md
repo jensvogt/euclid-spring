@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.64](https://github.com/jensvogt/euclid-spring/compare/euclid-spring-boot-starter-v0.1.63...euclid-spring-boot-starter-v0.1.64) (2026-12-28)
+
+
+### Bug Fixes
+
+* bump euclid-jdk version ([1f84059](https://github.com/jensvogt/euclid-spring/commit/1f84059dd86271f1ddff2b1c0ad98bf31a2b868a))
+
 ## [0.1.63](https://github.com/jensvogt/euclid-spring/compare/euclid-spring-boot-starter-v0.1.62...euclid-spring-boot-starter-v0.1.63) (2026-12-15)
 
 
