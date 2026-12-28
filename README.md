@@ -1,5 +1,11 @@
 # euclid-spring-boot-starter
 
+![Release](https://img.shields.io/github/v/release/jensvogt/euclid-spring)
+![Downloads](https://img.shields.io/github/downloads/jensvogt/euclid-spring/total)
+![License](https://img.shields.io/github/license/jensvogt/euclid-spring)
+![Language](https://img.shields.io/github/languages/top/jensvogt/euclid-spring)
+![CI](https://img.shields.io/github/actions/workflow/status/jensvogt/euclid-spring/build.yml)
+
 Spring Boot auto-configuration for [euclid-jdk](https://github.com/jensvogt/euclid-jdk), the Java
 client library for the [Euclid](https://github.com/jensvogt/euclid) access and SQS APIs. Adds an
 auto-configured `EuclidEqs`, `EuclidEsm`, `EuclidEes` and `EuclidEns` beans, and annotations for
