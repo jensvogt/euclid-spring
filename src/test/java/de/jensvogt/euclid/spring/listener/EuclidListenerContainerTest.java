@@ -109,7 +109,7 @@ class EuclidListenerContainerTest {
         euclidEns = mock(EuclidEns.class);
         when(euclidEns.getTopicErn(anyString())).thenReturn(GetTopicErnResponse.builder().ern("topic-ern").build());
         when(euclidEns.listSubscriptions(anyString())).thenReturn(ListSubscriptionsResponse.builder()
-                .subscriptions(List.of(new Subscription("sub-ern", "topic-ern", "SQS", "test-ern", "now", "now")))
+                .subscriptions(List.of(new Subscription("sub-ern", "topic-ern", "SQS", "test-ern", "ACTIVE", Map.of(), "now", "now")))
                 .total(1).build());
 
         @SuppressWarnings("unchecked")
